@@ -27,11 +27,11 @@
       "country": "us",
       "name_en": "Consolidated Screening List (CSL)",
       "file": "data/entities/us.json",
-      "record_count": 26241,
+      "record_count": 26178,
       "source_url": "https://www.trade.gov/consolidated-screening-list",
       "update_frequency": "daily",
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-08"
     }
   ],
-  "generated_at": "2026-12-06T21:11:10Z"
+  "generated_at": "2026-12-08T00:50:54Z"
 }
